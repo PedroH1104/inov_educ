@@ -1,18 +1,18 @@
+import { Picker } from "@react-native-picker/picker";
+import { useRouter } from 'expo-router';
 import { useEffect, useState } from "react";
 import {
-  View,
-  Text,
-  TextInput,
+  ActivityIndicator,
+  Alert,
+  Platform,
   ScrollView,
   StyleSheet,
+  Text,
+  TextInput,
   TouchableOpacity,
-  Alert,
-  Platform, // 👈 Importado para verificar a plataforma (iOS)
-  ActivityIndicator, // 👈 Importado para o indicador de loading
+  View,
 } from "react-native";
-import { Picker } from "@react-native-picker/picker";
-import { SERIES, COMPETENCIAS_BNCC } from "../../data/bncc";
-import { useRouter } from 'expo-router';
+import { COMPETENCIAS_BNCC, SERIES } from "../../data/bncc";
 
 
 // Definição da interface (AJUSTADA: Removidas variacoes e adaptacoes)
@@ -28,7 +28,7 @@ interface Atividade {
 }
 
 // ⚠️ ATENÇÃO: COLOQUE SUA NOVA CHAVE DE API AQUI!
-const GEMINI_API_KEY = "AIzaSyBEyynuNSK7Q5koyop7Wcjcn-5PWUBEEjc";
+const GEMINI_API_KEY = "AIzaSyBYbrU1OI4TnXN58XzH-sw4ubyoToIHcyw";
 const MODEL_NAME = "gemini-2.5-flash";
 
 export default function Home() {
@@ -221,7 +221,7 @@ IMPORTANTE: SUA RESPOSTA DEVE SER SOMENTE UM OBJETO JSON VÁLIDO, SEM TEXTO OU M
 
   return (
     <ScrollView style={styles.container}>
-      <Text style={styles.header}>Gerador de Atividades 4.0</Text>
+      <Text style={styles.header}>PROFIDEIAS</Text>
 
       <View style={styles.card}>
 
